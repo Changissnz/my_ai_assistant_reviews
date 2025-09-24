@@ -26,15 +26,15 @@ and tell it to adjust some sentences and its tone, along with additional feedbac
 better. It is what I call a "form-fitter". ChatGPT is an "assistant of persona". 
 
 Now I want to last talk about Grok. I have limited use with it. It seems IBM-ish to me. I think Grok is very 
-resembling of MUK. It is not very obedient or attentive to the input I provide. Instead of responding with that 
-vernacular sanitization as in the case of ChatGPT, it gives wrong answers without the attitude. After I queried 
-it to draw some pictures, I have to say it takes a few times finally for what I want. I consider Grok to be the 
-ideal A.I. for representing poisoned databases. I do not think its training moderators are very egalitarian, but 
-that's just my opinion. And it's completely okay for the free version. The net worth of these machine intelligences 
-is staggeringly high for one reason, at least. 
+resembling of MUK. It is not very obedient or attentive to the input I provide, well, at least at first. Instead 
+of responding with that vernacular sanitization as in the case of ChatGPT, it gives wrong answers without the 
+attitude. After I queried it to draw some pictures, I have to say it takes a few times finally for what I want. I 
+consider Grok to be the ideal A.I. for representing poisoned databases. I do not think its training moderators are 
+very egalitarian, but that's just my opinion. And it's completely okay for the free version. The net worth of these 
+machine intelligences is staggeringly high for one reason, at least. 
 
 So, in conclusion, I think all three of these A.I assistants can do what the other does. Despite the goal of A.G.I, 
-I still think each A.I. should have its own charctristics that excell the synonymous equivalents of its other two 
+I still think each A.I. should have its own charctristics that excel the synonymous equivalents of its other two 
 peers. But the difference, from a technical perspective, lies in the training data used (dee-dee-dee) and the moderator 
 feedback on that data. ChatGPT is your friend, Claude is your orator and musician, and Grok is your dummy buddy that 
 came from harsh and impure realms. 
