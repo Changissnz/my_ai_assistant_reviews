@@ -34,7 +34,7 @@ very egalitarian, but that's just my opinion. And it's completely okay for the f
 machine intelligences is staggeringly high for one reason, at least. 
 
 So, in conclusion, I think all three of these A.I assistants can do what the other does. Despite the goal of A.G.I, 
-I still think each A.I. should have its own characteristics that excel the synonymous equivalents of its other two 
+I still think each A.I. should have its own characteristics that exceed the synonymous equivalents of its other two 
 peers. But the difference, from a technical perspective, lies in the training data used (dee-dee-dee) and the moderator 
 feedback on that data. ChatGPT is your friend, Claude is your orator and musician, and Grok is your dummy buddy that 
 came from harsh and impure realms. 
